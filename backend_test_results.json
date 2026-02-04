@@ -1,0 +1,142 @@
+{
+  "total_tests": 16,
+  "passed_tests": 13,
+  "success_rate": 81.25,
+  "failed_tests": [
+    {
+      "test_name": "Verifier Agent - Exception Handling",
+      "success": false,
+      "details": "",
+      "error": "Failed to generate chat completion: litellm.InternalServerError: litellm.InternalServerError: geminiException - {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"The model is overloaded. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "timestamp": "2026-02-04T09:53:44.589188"
+    },
+    {
+      "test_name": "E2E - Weather Workflow",
+      "success": false,
+      "details": "Status: partial, Planning: True, Execution: True, Verification: False",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:58.481127"
+    },
+    {
+      "test_name": "E2E - Weather Answer Quality",
+      "success": false,
+      "details": "Mentions Paris: False, Mentions weather: False",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:58.481149"
+    }
+  ],
+  "all_results": [
+    {
+      "test_name": "Weather Tool - Valid City (London)",
+      "success": true,
+      "details": "City: London, Temp: 7.5\u00b0C, Weather: broken clouds",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:07.736253"
+    },
+    {
+      "test_name": "Weather Tool - Invalid City Handling",
+      "success": true,
+      "details": "Correctly handled invalid city",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:07.874869"
+    },
+    {
+      "test_name": "News Tool - Technology Query",
+      "success": true,
+      "details": "Found 5 articles, Total available: 38511",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:08.228220"
+    },
+    {
+      "test_name": "News Tool - Article Structure",
+      "success": true,
+      "details": "Title: True, Source: True",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:08.228252"
+    },
+    {
+      "test_name": "News Tool - Headlines Query",
+      "success": true,
+      "details": "Found 5 headlines",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:08.552065"
+    },
+    {
+      "test_name": "Gemini Client - Text Generation",
+      "success": true,
+      "details": "Response length: 9 chars",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:09.825026"
+    },
+    {
+      "test_name": "Gemini Client - JSON Generation",
+      "success": true,
+      "details": "JSON keys: ['name', 'value']",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:12.470197"
+    },
+    {
+      "test_name": "Planner Agent - Weather Task",
+      "success": true,
+      "details": "Generated 1 steps, Weather tool: True",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:23.329591"
+    },
+    {
+      "test_name": "Planner Agent - News Task",
+      "success": true,
+      "details": "Generated 1 steps, News tool: True",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:26.110388"
+    },
+    {
+      "test_name": "Executor Agent - Plan Execution",
+      "success": true,
+      "details": "Executed 1 steps, 1 successful, Status: success",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:26.168032"
+    },
+    {
+      "test_name": "Executor Agent - Weather Step",
+      "success": true,
+      "details": "Step status: success, Has output: True",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:26.168063"
+    },
+    {
+      "test_name": "Verifier Agent - Exception Handling",
+      "success": false,
+      "details": "",
+      "error": "Failed to generate chat completion: litellm.InternalServerError: litellm.InternalServerError: geminiException - {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"The model is overloaded. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "timestamp": "2026-02-04T09:53:44.589188"
+    },
+    {
+      "test_name": "E2E - Weather Workflow",
+      "success": false,
+      "details": "Status: partial, Planning: True, Execution: True, Verification: False",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:58.481127"
+    },
+    {
+      "test_name": "E2E - Weather Answer Quality",
+      "success": false,
+      "details": "Mentions Paris: False, Mentions weather: False",
+      "error": "",
+      "timestamp": "2026-02-04T09:53:58.481149"
+    },
+    {
+      "test_name": "E2E - News Workflow",
+      "success": "Here are the latest technology news updates:\n\n1. **OLED M6 MacBook Pro Launch Scheduled for Q4 2026**\nApple is reportedly planning a redesign for its MacBook Pro line that will include OLED upgrades and the first 2nm chipsets (M6), though Samsung has not yet begun mass production of the components.\n[Read more at Wccftech](https://wccftech.com/oled-m6-macbook-pro-launch-in-q4-2026-but-samsung-yet-to-start-mass-production/)\n\n2. **India's Tech Sector to See Massive Growth in GCCs by 2030**\nA new report suggests India will host over 2,400 Global Capability Centers (GCCs) by 2030, employing roughly 2.8 million professionals and significantly impacting the commercial real estate market.\n[Read more at BusinessLine](https://www.thehindubusinessline.com/info-tech/india-to-host-over-2400-gcc-by-2030-employing-28-million-professionals-report/article70586780.ece)\n\n3. **Japan's Deep-Sea Mining Milestone**\nJapan has initiated a five-week deep-sea mining project to explore mineral extraction for clean energy, serving as a critical test for balancing technological advancement with environmental risks.\n[Read more at Grist](https://grist.org/international/japans-unprecedented-project-could-test-the-limits-of-deep-sea-mining/)\n\n4. **The Evolving Role of AI Leadership**\nThe head of AI at IT service provider CGI discusses how artificial intelligence is being used to increase throughput and solve major challenges, while predicting that specific 'AI Lead' job titles may eventually become obsolete as the tech integrates further.\n[Read more at ComputerWeekly](https://www.computerweekly.com/news/366638633/CGIs-artificial-intelligence-boss-knows-his-job-title-wont-exist-for-long)",
+      "details": "Status: complete, Has answer: True",
+      "error": "",
+      "timestamp": "2026-02-04T09:54:18.186679"
+    },
+    {
+      "test_name": "E2E - News Answer Quality",
+      "success": true,
+      "details": "Mentions tech/news: True",
+      "error": "",
+      "timestamp": "2026-02-04T09:54:18.187518"
+    }
+  ]
+}
